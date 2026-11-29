@@ -4,15 +4,7 @@ A dependency-free JavaScript canvas effect with drifting particles and Gaussian 
 
 ## Try it
 
-Open `index.html` directly in your browser. The demo uses classic scripts so it also works from `file://` without a server.
-
-Alternatively, run `npm run demo` and open http://localhost:8080.
-
-The demo has live controls for count, blur, FPS, color palettes, system/light/dark appearance, and separate light/dark background colors. `npm test` checks that the browser bundle is current and runs the simulation and lifecycle tests.
-
-The demo generates its palette buttons and swatches from the `palettes` object in `demo/demo.js`. Add or edit a `{ light: [...], dark: [...] }` entry there; no HTML changes are needed. Each appearance can have any number of colors.
-
-Appearance buttons embed Lucide's [monitor](https://lucide.dev/icons/monitor), [sun](https://lucide.dev/icons/sun), and [moon](https://lucide.dev/icons/moon) SVGs directly in the HTML. Their upstream license is included in `demo/lucide-LICENSE.txt`; no icon package or runtime download is required.
+[Open the live demo](https://pkrstic.github.io/firefly/).
 
 ## Use it
 
