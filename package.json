@@ -1,0 +1,16 @@
+{
+  "name": "canvas-fireflies",
+  "version": "0.2.0",
+  "description": "Dependency-free canvas fireflies with Gaussian depth-of-field blur.",
+  "type": "module",
+  "main": "./src/fireflies.js",
+  "exports": "./src/fireflies.js",
+  "files": ["src", "dist", "README.md"],
+  "scripts": {
+    "build:browser": "node scripts/build-browser.js",
+    "prepack": "npm run build:browser",
+    "test": "node scripts/build-browser.js --check && node --test",
+    "demo": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}

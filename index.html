@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="hsl(162, 41.67%, 4.71%)">
+  <title>Fireflies — a little atmosphere</title>
+  <link rel="stylesheet" href="./demo/style.css">
+</head>
+<body>
+  <canvas id="fireflies" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <header>
+    <a class="wordmark" href="./"><span class="mark" aria-hidden="true">✳</span> fireflies<span class="version"> / 0.2</span></a>
+    <a class="source-link" href="./src/fireflies.js">View source <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <div class="eyebrow"><span></span> A TINY CANVAS LIBRARY</div>
+    <h1>A little light.<br>A little <em>life.</em></h1>
+    <p class="intro">An atmosphere of drifting light, shaped by depth.<br>Lightweight JavaScript. A single canvas. Yours to play with.</p>
+    <div class="actions">
+      <button id="pause" type="button"><span aria-hidden="true">Ⅱ</span> Pause motion</button>
+      <button id="shuffle" type="button" class="secondary"><span aria-hidden="true">↻</span> Start fresh</button>
+    </div>
+    <div class="code-preview"><span>import</span> Fireflies <span>from</span> <strong>'canvas-fireflies'</strong>;<br><span>new</span> Fireflies(canvas, { count: <b id="code-count">180</b> });</div>
+  </main>
+  <aside class="controls" aria-label="Firefly configuration">
+    <div class="panel-heading"><div><span class="eyebrow">THE PLAYGROUND</span><h2>Make it your own</h2></div><span class="live"><i></i> LIVE</span></div>
+    <div class="appearance-row">
+      <span id="appearance-label">Appearance</span>
+      <!-- Lucide monitor, sun, and moon: https://lucide.dev/icons. License: demo/lucide-LICENSE.txt -->
+      <div id="appearance" class="appearance-buttons" role="group" aria-labelledby="appearance-label">
+        <button type="button" data-theme="auto" aria-pressed="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <rect width="20" height="14" x="2" y="3" rx="2" />
+            <line x1="8" x2="16" y1="21" y2="21" />
+            <line x1="12" x2="12" y1="17" y2="21" />
+          </svg>
+          <span>System</span>
+        </button>
+        <button type="button" data-theme="light" aria-pressed="false">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+          <span>Light</span>
+        </button>
+        <button type="button" data-theme="dark" aria-pressed="false">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+          </svg>
+          <span>Dark</span>
+        </button>
+      </div>
+    </div>
+    <p id="appearance-status" class="appearance-status" aria-live="polite"></p>
+    <div class="background-colors" role="group" aria-label="Background colors">
+      <label for="background-light"><input id="background-light" type="color" value="#f4f7ee"> Light background</label>
+      <label for="background-dark"><input id="background-dark" type="color" value="#07110e"> Dark background</label>
+    </div>
+    <label class="slider-label" for="count">Fireflies <output id="count-value">180</output></label>
+    <input id="count" type="range" min="0" max="500" value="180" step="10">
+    <label class="slider-label" for="blur">Depth blur <output id="blur-value">8 px</output></label>
+    <input id="blur" type="range" min="0" max="24" value="8" step="0.5">
+    <label class="slider-label" for="fps">Frame limit <output id="fps-value">60 fps</output></label>
+    <input id="fps" type="range" min="10" max="120" value="60" step="5">
+    <div class="palette-heading">Color palette <span id="palette-name"></span></div>
+    <div class="palettes" role="group" aria-label="Color palette"></div>
+    <div class="panel-note"><span aria-hidden="true">◎</span> Near, far, and somewhere in between.<br>Gaussian blur brings every layer to life.</div>
+  </aside>
+  <footer><span><i></i> <span id="status">180 particles · running</span></span><span>NO DEPENDENCIES <b>·</b> JUST LIGHT</span></footer>
+  <script src="./dist/fireflies.js" defer></script>
+  <script src="./demo/demo.js" defer></script>
+</body>
+</html>

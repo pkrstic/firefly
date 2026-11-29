@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --scheme: dark;
+  --page: hsl(162, 41.67%, 4.71%);
+  --text: hsl(96, 29.41%, 93.33%);
+  --body-glow: hsla(138, 26.32%, 14.9%, 0.1451);
+  --vignette: hsla(145.71, 53.85%, 2.55%, 0.3333);
+  --accent: hsl(84.71, 59.65%, 77.65%);
+  --mark: hsl(87.12, 63.48%, 77.45%);
+  --muted: hsl(134.12, 7.05%, 47.25%);
+  --subtle: hsl(132.86, 8.05%, 65.88%);
+  --border: hsla(118.12, 19.05%, 67.06%, 0.149);
+  --eyebrow: hsl(92.43, 20.9%, 65.29%);
+  --point: hsl(87.43, 84%, 75.49%);
+  --intro: hsl(136, 7.39%, 60.2%);
+  --button-text: hsl(108.75, 28.57%, 10.98%);
+  --secondary-text: hsl(125, 8.96%, 73.73%);
+  --secondary-border: hsla(117.69, 12.62%, 59.61%, 0.2078);
+  --secondary-bg: hsla(145.71, 25.93%, 10.59%, 0.502);
+  --button-hover: hsl(85.38, 74.29%, 86.27%);
+  --secondary-hover: hsl(138.75, 18.6%, 16.86%);
+  --code: hsl(130, 6.19%, 61.96%);
+  --code-border: hsla(103.85, 10.83%, 47.06%, 0.2667);
+  --code-keyword: hsl(144, 11.21%, 43.73%);
+  --code-string: hsl(89.33, 25.42%, 65.29%);
+  --code-number: hsl(77.87, 35.34%, 73.92%);
+  --panel-border: hsla(114.38, 18.18%, 65.49%, 0.149);
+  --panel: hsla(147.69, 28.89%, 8.82%, 0.851);
+  --quiet: hsl(130.43, 9.54%, 47.25%);
+  --live-border: hsla(101.18, 20%, 50%, 0.2078);
+  --live: hsl(88.12, 36.36%, 65.49%);
+  --status: hsl(87.74, 65.96%, 72.35%);
+  --label: hsl(124.62, 8.72%, 70.78%);
+  --value: hsl(89.09, 34.02%, 80.98%);
+  --track-fill: hsl(89.09, 46.48%, 72.16%);
+  --track: hsl(133.33, 16.98%, 20.78%);
+  --thumb: hsl(86.54, 54.17%, 81.18%);
+  --knob-border: hsl(140, 30.61%, 9.61%);
+  --knob-ring: hsl(90.48, 42.28%, 70.78%);
+  --swatch-bg: hsl(145, 31.58%, 7.45%);
+  --swatch-border: hsla(97.5, 17.24%, 45.49%, 0.1804);
+  --selected-border: hsla(93.44, 36.09%, 66.86%, 0.549);
+  --selected-bg: hsl(105.71, 28%, 14.71%);
+  --note-border: hsla(97.5, 17.24%, 45.49%, 0.149);
+  --note: hsl(131.43, 8.64%, 47.65%);
+  --note-icon: hsl(90.77, 20.86%, 63.33%);
+  --footer: hsl(135, 10.81%, 43.53%);
+}
+:root[data-theme="light"] {
+  --scheme: light;
+  --page: hsl(80, 36%, 95.1%);
+  --text: hsl(137.14, 28%, 14.71%);
+  --body-glow: hsla(84.51, 45.81%, 69.61%, 0.1255);
+  --vignette: hsla(91.58, 34.55%, 89.22%, 0.1882);
+  --accent: hsl(101.1, 50.34%, 28.43%);
+  --mark: hsl(97.39, 46.31%, 29.22%);
+  --muted: hsl(110, 8.74%, 40.39%);
+  --subtle: hsl(111.43, 11.86%, 34.71%);
+  --border: hsla(107.65, 15.6%, 42.75%, 0.2196);
+  --eyebrow: hsl(94.12, 29.82%, 33.53%);
+  --point: hsl(96.28, 51.19%, 32.94%);
+  --intro: hsl(106.96, 11.68%, 38.63%);
+  --button-text: hsl(0, 0%, 100%);
+  --secondary-text: hsl(108.39, 20.26%, 30%);
+  --secondary-border: hsla(107.65, 15.6%, 42.75%, 0.3137);
+  --secondary-bg: hsla(86.25, 33.33%, 90.59%, 0.851);
+  --button-hover: hsl(101.61, 50.82%, 23.92%);
+  --secondary-hover: hsl(87.69, 36.11%, 85.88%);
+  --code: hsl(107.37, 10.86%, 34.31%);
+  --code-border: hsla(103.85, 10.83%, 47.06%, 0.3333);
+  --code-keyword: hsl(106.67, 18.75%, 37.65%);
+  --code-string: hsl(93.51, 50.99%, 29.61%);
+  --code-number: hsl(64.94, 59.44%, 28.04%);
+  --panel-border: hsla(107.65, 15.6%, 42.75%, 0.2196);
+  --panel: hsla(80, 60%, 98.04%, 0.9098);
+  --quiet: hsl(106.67, 12.92%, 40.98%);
+  --live-border: hsla(101.18, 20%, 50%, 0.3765);
+  --live: hsl(96, 38.96%, 30.2%);
+  --status: hsl(91.72, 49.71%, 34.31%);
+  --label: hsl(105.52, 17.58%, 32.35%);
+  --value: hsl(107.14, 33.87%, 24.31%);
+  --track-fill: hsl(92, 39.27%, 37.45%);
+  --track: hsl(94.29, 24.71%, 83.33%);
+  --thumb: hsl(94.52, 45.91%, 31.18%);
+  --knob-border: hsl(84, 45.45%, 95.69%);
+  --knob-ring: hsl(93.91, 33.33%, 40.59%);
+  --swatch-bg: hsl(85.71, 36.84%, 92.55%);
+  --swatch-border: hsla(97.5, 17.24%, 45.49%, 0.2784);
+  --selected-border: hsla(93.91, 33.33%, 40.59%, 0.7333);
+  --selected-bg: hsl(86.25, 43.24%, 85.49%);
+  --note-border: hsla(97.5, 17.24%, 45.49%, 0.2392);
+  --note: hsl(104.44, 13.04%, 40.59%);
+  --note-icon: hsl(96.23, 29.28%, 35.49%);
+  --footer: hsl(102, 14.71%, 40%);
+}
+:root { color-scheme: var(--scheme); font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--page); font-synthesis: none; }
+* { box-sizing: border-box; }
+body { position: relative; padding-bottom: 145px; margin: 0; min-height: 100svh; overflow-x: hidden; background: radial-gradient(ellipse at 72% 48%, var(--body-glow), transparent 60%); }
+#fireflies { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.vignette { position: fixed; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 62% 47%, transparent 10%, var(--vignette) 100%); }
+header, main, aside, footer { position: relative; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 38px 5.3%; }
+a { color: inherit; text-decoration: none; }
+.wordmark { font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -1px; }
+.mark { display: inline-block; color: var(--mark); font-size: 29px; vertical-align: -2px; margin-right: 7px; }
+.version { font-family: 'DM Sans', sans-serif; font-size: 11px; color: var(--muted); letter-spacing: 1px; margin-left: 12px; }
+.source-link { color: var(--subtle); font-size: 12px; border: 1px solid var(--border); border-radius: 7px; padding: 10px 14px; }
+.source-link span { margin-left: 12px; }
+main { width: 60%; padding: 100px 0 150px 8.5%; }
+.eyebrow { display: flex; align-items: center; gap: 9px; font-size: 9px; font-weight: 600; letter-spacing: 2.2px; color: var(--eyebrow); }
+.eyebrow > span { height: 5px; width: 5px; border-radius: 50%; background: var(--point); box-shadow: 0 0 12px hsla(92.2, 100%, 75.88%, 0.502); }
+h1 { font-family: 'Manrope', sans-serif; font-size: clamp(52px, 5.9vw, 88px); font-weight: 500; line-height: 1.12; letter-spacing: -4px; margin: 29px 0 26px; }
+h1 em { font-family: Georgia, serif; color: var(--accent); font-weight: 400; }
+.intro { font-size: 14px; color: var(--intro); line-height: 1.9; margin: 0 0 30px; }
+button { cursor: pointer; font-family: inherit; transition: background .2s, border-color .2s; }
+.actions { display: flex; gap: 12px; }
+.actions button { border: 1px solid var(--accent); border-radius: 6px; padding: 12px 17px; font-size: 11px; font-weight: 600; background: var(--accent); color: var(--button-text); }
+.actions button span { margin-right: 7px; }
+.actions button.secondary { color: var(--secondary-text); border-color: var(--secondary-border); background: var(--secondary-bg); }
+.actions button:hover { background: var(--button-hover); }
+.actions button.secondary:hover { background: var(--secondary-hover); }
+.code-preview { font: 10px/1.9 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--code); margin-top: 47px; border-left: 1px solid var(--code-border); padding-left: 16px; }
+.code-preview span { color: var(--code-keyword); }
+.code-preview strong { color: var(--code-string); font-weight: 400; }
+.code-preview b { color: var(--code-number); font-weight: 400; }
+.controls { position: absolute; right: 7.7%; top: 170px; width: 320px; border: 1px solid var(--panel-border); border-radius: 14px; padding: 26px; background: var(--panel); backdrop-filter: blur(18px); box-shadow: 0 20px 80px hsla(0, 0%, 0%, 0.1333); }
+.panel-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 30px; }
+.panel-heading .eyebrow { font-size: 8px; letter-spacing: 1.7px; color: var(--quiet); }
+h2 { font-size: 17px; font-weight: 500; margin: 9px 0 0; letter-spacing: -.4px; }
+.live { font-size: 7px; letter-spacing: 1px; border: 1px solid var(--live-border); padding: 6px 7px; border-radius: 4px; color: var(--live); }
+.live i, footer i { display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: var(--status); margin-right: 5px; vertical-align: 1px; }
+.slider-label { display: flex; justify-content: space-between; font-size: 11px; color: var(--label); margin-bottom: 15px; }
+output { font: 10px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--value); }
+input[type=range] { appearance: none; width: 100%; height: 3px; background: linear-gradient(to right, var(--track-fill) var(--progress, 35%), var(--track) var(--progress, 35%)); border-radius: 3px; cursor: pointer; display: block; margin: 0 0 27px; }
+input[type=range]::-webkit-slider-thumb { appearance: none; width: 10px; height: 10px; border-radius: 50%; background: var(--thumb); border: 2px solid var(--knob-border); box-shadow: 0 0 0 1px var(--knob-ring); }
+input[type=range]::-moz-range-thumb { width: 8px; height: 8px; border-radius: 50%; background: var(--thumb); border: 2px solid var(--knob-border); }
+.palette-heading { display: flex; justify-content: space-between; font-size: 11px; color: var(--label); margin: 2px 0 13px; }
+.palette-heading span { color: var(--quiet); font-size: 10px; }
+.palettes { display: flex; flex-wrap: wrap; gap: 8px; }
+.palette { display: flex; flex-wrap: wrap; max-width: 100%; gap: 5px; padding: 9px 12px; background: var(--swatch-bg); border: 1px solid var(--swatch-border); border-radius: 5px; }
+.palette.selected { border-color: var(--selected-border); background: var(--selected-bg); }
+.palette i { flex-shrink: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--swatch); }
+.panel-note { border-top: 1px solid var(--note-border); margin-top: 23px; padding: 19px 0 0 25px; font-size: 9px; line-height: 1.8; color: var(--note); position: relative; }
+.panel-note > span { position: absolute; left: 0; top: 20px; font-size: 15px; color: var(--note-icon); }
+footer { position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: space-between; padding: 25px 5.3%; font-size: 9px; color: var(--footer); }
+footer > span:last-child { font-size: 8px; letter-spacing: 1.5px; }
+footer b { padding: 0 10px; font-weight: 400; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--thumb); outline-offset: 5px; }
+@media (min-width: 1550px) { main { padding-top: 150px; } .controls { top: 210px; } }
+@media (max-width: 1000px) { main { padding-left: 6%; } h1 { font-size: 60px; } .controls { right: 5%; width: 290px; padding: 22px; } .intro { font-size: 12px; } }
+@media (max-width: 760px) { body { padding-bottom: 0; } header { padding: 25px 7%; } main { width: 100%; padding: 70px 7% 45px; } h1 { font-size: clamp(52px, 11vw, 72px); letter-spacing: -3px; } .controls { position: relative; top: auto; right: auto; margin: 0 7% 45px; width: auto; max-width: 420px; } footer { position: relative; padding: 20px 7%; } footer > span:last-child { font-size: 6px; letter-spacing: 1px; } .code-preview { margin-top: 30px; } }
+
+.appearance-row { font-size: 11px; color: var(--label); }
+.appearance-buttons { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; margin-top: 10px; padding: 3px; background: var(--swatch-bg); border: 1px solid var(--border); border-radius: 7px; }
+.appearance-buttons button { display: flex; align-items: center; justify-content: center; gap: 5px; min-width: 0; padding: 8px 5px; border: 1px solid transparent; border-radius: 4px; background: transparent; color: var(--quiet); font-size: 10px; }
+.appearance-buttons button:hover { color: var(--value); background: var(--secondary-hover); }
+.appearance-buttons button[aria-pressed="true"] { color: var(--value); background: var(--selected-bg); border-color: var(--selected-border); }
+.appearance-buttons svg { flex-shrink: 0; width: 14px; height: 14px; }
+.appearance-status { color: var(--quiet); font-size: 9px; margin: 8px 0 16px; }
+.background-colors { display: flex; flex-wrap: wrap; gap: 10px 16px; padding-bottom: 20px; margin-bottom: 22px; border-bottom: 1px solid var(--note-border); }
+.background-colors label { display: flex; align-items: center; gap: 7px; color: var(--label); font-size: 9px; cursor: pointer; }
+input[type=color] { appearance: none; background: none; border: 1px solid var(--border); border-radius: 5px; padding: 2px; width: 25px; height: 25px; cursor: pointer; }
+input[type=color]::-webkit-color-swatch-wrapper { padding: 0; }
+input[type=color]::-webkit-color-swatch { border: 0; border-radius: 2px; }
+input[type=color]::-moz-color-swatch { border: 0; border-radius: 2px; }
