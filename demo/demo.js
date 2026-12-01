@@ -3,20 +3,24 @@
 
 
   const palettes = {
+    green: {
+      dark: Array.from({ length: 5 }, (_, i) => `hsl(100, 100%, ${i * 10 + 40}%)`),
+      light: Array.from({ length: 5 }, (_, i) => `hsl(100, 100%, ${i * 10 + 20}%)`)
+    },
     mono: {
-      dark: Array.from({ length: 5 }, (_, i) => `hsl(0, 0%, ${i * 15 + 20}%)`),
-      light: Array.from({ length: 3 }, (_, i) => `hsl(0, 0%, ${i * 15 + 10}%)`)
+      dark: Array.from({ length: 5 }, (_, i) => `hsl(200, 20%, ${i * 15 + 20}%)`),
+      light: Array.from({ length: 5 }, (_, i) => `hsl(200, 20%, ${i * 15 + 10}%)`)
     },
     orange: {
-      dark: Array.from({ length: 3 }, (_, i) => `hsl(30, 100%, ${i * 10 + 40}%)`),
-      light: Array.from({ length: 3 }, (_, i) => `hsl(30, 100%, ${i * 10 + 40}%)`)
+      dark: Array.from({ length: 5 }, (_, i) => `hsl(30, 100%, ${i * 10 + 40}%)`),
+      light: Array.from({ length: 5 }, (_, i) => `hsl(30, 100%, ${i * 10 + 40}%)`)
     },
     blues: {
-      dark: ["hsl(180, 100%, 70%)", "hsl(190, 100%, 60%)", "hsl(195.79, 100%, 96.27%)"],
-      light: ["hsl(180, 100%, 30%)", "hsl(190, 100%, 40%)", "hsl(189.18, 55.06%, 34.9%)"]
+      dark: Array.from({ length: 5 }, (_, i) => `hsl(200, 100%, ${i * 10 + 40}%)`),
+      light: Array.from({ length: 5 }, (_, i) => `hsl(200, 100%, ${i * 10 + 20}%)`)
     },
     vibrant: {
-      dark: Array.from({ length: 12 }, (_, i) => `hsl(${i * 30}, 100%, 50%)`),
+      dark: Array.from({ length: 12 }, (_, i) => `hsl(${i * 30}, 70%, 50%)`),
       light: Array.from({ length: 12 }, (_, i) => `hsl(${i * 30}, 100%, 60%)`)
     },
   };
@@ -44,11 +48,12 @@
   const colorScheme = window.matchMedia("(prefers-color-scheme: dark)");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const effect = new window.Fireflies(document.querySelector("canvas"), {
-    count: 180,
+    count: 150,
     colors: palettes[selectedPalette],
     theme: "auto",
     backgroundColors: { light: "hsl(80, 36%, 95.1%)", dark: "hsl(162, 41.67%, 4.71%)" },
-    maxBlur: 8,
+    maxBlur: 5,
+    maxFPS: 40,
     radius: [1.2, 3.2],
     autoStart: !reducedMotion.matches,
   });

@@ -141,8 +141,6 @@ input[type=range]::-moz-range-thumb { width: 8px; height: 8px; border-radius: 50
 .palette { display: flex; flex-wrap: wrap; max-width: 100%; gap: 5px; padding: 9px 12px; background: var(--swatch-bg); border: 1px solid var(--swatch-border); border-radius: 5px; }
 .palette.selected { border-color: var(--selected-border); background: var(--selected-bg); }
 .palette i { flex-shrink: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--swatch); }
-.panel-note { border-top: 1px solid var(--note-border); margin-top: 23px; padding: 19px 0 0 25px; font-size: 9px; line-height: 1.8; color: var(--note); position: relative; }
-.panel-note > span { position: absolute; left: 0; top: 20px; font-size: 15px; color: var(--note-icon); }
 footer { position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: space-between; padding: 25px 5.3%; font-size: 9px; color: var(--footer); }
 footer > span:last-child { font-size: 8px; letter-spacing: 1.5px; }
 footer b { padding: 0 10px; font-weight: 400; }

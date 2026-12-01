@@ -22,7 +22,7 @@
       <button id="pause" type="button"><span aria-hidden="true">Ⅱ</span> Pause motion</button>
       <button id="shuffle" type="button" class="secondary"><span aria-hidden="true">↻</span> Start fresh</button>
     </div>
-    <div class="code-preview"><span>import</span> Fireflies <span>from</span> <strong>'canvas-fireflies'</strong>;<br><span>new</span> Fireflies(canvas, { count: <b id="code-count">180</b> });</div>
+    <div class="code-preview"><span>import</span> Fireflies <span>from</span> <strong>'canvas-fireflies'</strong>;<br><span>new</span> Fireflies(canvas, { count: <b id="code-count">150</b> });</div>
   </main>
   <aside class="controls" aria-label="Firefly configuration">
     <div class="panel-heading"><div><span class="eyebrow">THE PLAYGROUND</span><h2>Make it your own</h2></div><span class="live"><i></i> LIVE</span></div>
@@ -65,17 +65,16 @@
       <label for="background-light"><input id="background-light" type="color" value="#f4f7ee"> Light background</label>
       <label for="background-dark"><input id="background-dark" type="color" value="#07110e"> Dark background</label>
     </div>
-    <label class="slider-label" for="count">Fireflies <output id="count-value">180</output></label>
-    <input id="count" type="range" min="0" max="500" value="180" step="10">
-    <label class="slider-label" for="blur">Depth blur <output id="blur-value">8 px</output></label>
-    <input id="blur" type="range" min="0" max="24" value="8" step="0.5">
-    <label class="slider-label" for="fps">Frame limit <output id="fps-value">60 fps</output></label>
-    <input id="fps" type="range" min="10" max="120" value="60" step="5">
+    <label class="slider-label" for="count">Fireflies <output id="count-value">150</output></label>
+    <input id="count" type="range" min="0" max="500" value="150" step="10">
+    <label class="slider-label" for="blur">Depth blur <output id="blur-value">5 px</output></label>
+    <input id="blur" type="range" min="0" max="24" value="5" step="0.5">
+    <label class="slider-label" for="fps">Frame limit <output id="fps-value">40 fps</output></label>
+    <input id="fps" type="range" min="10" max="120" value="40" step="5">
     <div class="palette-heading">Color palette <span id="palette-name"></span></div>
     <div class="palettes" role="group" aria-label="Color palette"></div>
-    <div class="panel-note"><span aria-hidden="true">◎</span> Near, far, and somewhere in between.<br>Gaussian blur brings every layer to life.</div>
   </aside>
-  <footer><span><i></i> <span id="status">180 particles · running</span></span><span>NO DEPENDENCIES <b>·</b> JUST LIGHT</span></footer>
+  <footer><span><i></i> <span id="status">150 particles · running</span></span><span>NO DEPENDENCIES <b>·</b> JUST LIGHT</span></footer>
   <script src="./dist/fireflies.js" defer></script>
   <script src="./demo/demo.js" defer></script>
 </body>
