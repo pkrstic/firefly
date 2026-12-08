@@ -1,6 +1,6 @@
 {
   "name": "canvas-fireflies",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "Dependency-free canvas fireflies with Gaussian depth-of-field blur.",
   "type": "module",
   "main": "./src/fireflies.js",
