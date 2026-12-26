@@ -2,6 +2,8 @@
 
 A dependency-free JavaScript canvas effect with drifting particles and Gaussian depth-of-field blur. Includes a native ES module and a prebuilt classic browser script. No build step required to use it.
 
+[![Canvas Fireflies preview with glowing green and gold particles](assets/fireflies-preview.png)](https://pkrstic.github.io/firefly/)
+
 ## Try it
 
 [Open the live demo](https://pkrstic.github.io/firefly/).
